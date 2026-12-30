@@ -1,0 +1,100 @@
+{
+    "KBEff": {
+        "SW": "shock wave",
+        "ASS": "sniper",
+        "KB": "knock back"
+    },
+    "UType": {
+        "BURROW_UP": "burrow up",
+        "BURROW_MOVE": "burrow move",
+        "IDLE": "idle",
+        "HB": "hit back",
+        "BURROW_DOWN": "burrow down",
+        "ENTER": "enter",
+        "ATK": "attack",
+        "WALK": "walk",
+        "SOUL": "soul",
+        "ATK_2": "attack 2",
+        "ATK_3": "attack 3",
+        "ATK_4": "attack 4",
+        "ATK_5": "attack 5",
+        "ATK_6": "attack 6",
+        "ATK_7": "attack 7",
+        "ATK_8": "attack 8",
+        "ATK_9": "attack 9",
+        "ATK_10": "attack 10"
+    },
+    "VolcEff": {
+        "DURING": "on",
+        "START": "start",
+        "END": "end"
+    },
+    "ArmorEff": {
+        "BUFF": "buff",
+        "DEBUFF": "debuff"
+    },
+    "LethEff": {
+        "BUFF": "buff",
+        "DEBUFF": "debuff"
+    },
+    "SpeedEff": {
+        "UP": "increase",
+        "DOWN": "decrease"
+    },
+    "WaveType": {
+        "DEF": "default"
+    },
+    "WeakUpEff": {
+        "UP": "increase"
+    },
+    "WarpEff": {
+        "ENTER": "enter",
+        "EXIT": "exit"
+    },
+    "NyType": {
+        "BASE": "base",
+        "ATK": "attack",
+        "EXT": "extra"
+    },
+    "BarrierEff": {
+        "DESTR": "destroy",
+        "BREAK": "break",
+        "NONE": "default"
+    },
+    "BGWvType": {
+        "ENEMY": "enemy wave",
+        "UNIT": "unit wave"
+    },
+    "ZombieEff": {
+        "DOWN": "knock down",
+        "REVIVE": "revive",
+        "BACK" : "back"
+    },
+    "SniperEff": {
+        "IDLE": "idle",
+        "ATK": "attack"
+    },
+    "DefEff": {
+        "DEF": "default"
+    },
+    "ShieldEff": {
+        "FULL" : "full",
+        "HALF" : "half",
+        "BROKEN" : "broken",
+        "BREAKER" : "breaker",
+        "REGENERATION" : "regeneration"
+    },
+    "DmgCap": {
+        "FAIL" : "fail",
+        "SUCCESS" : "success"
+    },
+    "GuardEff": {
+        "NONE": "default",
+        "BREAK": "break"
+    },
+    "BlastEff": {
+        "START": "Start",
+        "EXPLODE": "Explode",
+        "DUMMY": "Dummy"
+    }
+}
